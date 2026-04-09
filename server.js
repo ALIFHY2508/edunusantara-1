@@ -1,4 +1,5 @@
 require("dotenv").config();
+const path = require("path");
 
 const http = require("http");
 const express = require("express");
@@ -8,6 +9,7 @@ const jwt = require("jsonwebtoken");
 const { Server } = require("socket.io");
 
 const { getDb, runMigrations } = require("./db");
+
 
 const PORT = process.env.PORT || 4000;
 const JWT_SECRET = process.env.JWT_SECRET || "dev-secret-change-me";
@@ -23,6 +25,8 @@ const io = new Server(server, {
 
 app.use(cors());
 app.use(express.json());
+app.use(express.static(path.join(__dirname, "edunusantara-lms/edunusantara-lms")));
+
 
 function createToken(user) {
   return jwt.sign(
@@ -328,6 +332,16 @@ app.get("/health", (req, res) => {
   res.json({ status: "ok" });
 });
 
+// SPA fallback - serve index.html for all non-API routes
+app.get("*", (req, res) => {
+  if (!req.path.startsWith("/api/")) {
+    res.sendFile(path.join(__dirname, "edunusantara-lms/edunusantara-lms/index.html"));
+  } else {
+    res.status(404).json({ error: "API endpoint not found" });
+  }
+});
+
+
 io.on("connection", (socket) => {
   broadcastLeaderboardUpdate();
 
@@ -343,9 +357,11 @@ runMigrations((err) => {
     process.exit(1);
   }
 
-  server.listen(PORT, () => {
-    // eslint-disable-next-line no-console
-    console.log(`Edunusantara backend running on http://localhost:${PORT}`);
-  });
+server.listen(PORT, () => {
+  // eslint-disable-next-line no-console
+  console.log(`🚀 Edunusantara running on http://localhost:${PORT}`);
+  console.log("🌐 Open your browser at: http://localhost:${PORT}");
+});
+
 });
 

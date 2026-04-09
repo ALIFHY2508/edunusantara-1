@@ -1,0 +1,310 @@
+{
+  "m7_bab4_quizzes": [
+    {
+      "id": "q-m7-4-1",
+      "question": "Himpunan bilangan prima kurang dari 10 adalah...",
+      "options": ["{2, 3, 5, 7}", "{1, 3, 5, 7}", "{2, 3, 4, 5, 7}", "{3, 5, 7, 9}"],
+      "correctIndex": 0
+    },
+    {
+      "id": "q-m7-4-2",
+      "question": "Perhatikan himpunan A = {1, 2, 3, 4, 5}. Banyak anggota himpunan A adalah...",
+      "options": ["4", "5", "6", "7"],
+      "correctIndex": 1
+    },
+    {
+      "id": "q-m7-4-3",
+      "question": "Himpunan huruf vokal dalam alfabet adalah...",
+      "options": ["{A, E, I, O, U}", "{A, I, O, U}", "{E, I, O, U}", "{A, E, I, U}"],
+      "correctIndex": 0
+    },
+    {
+      "id": "q-m7-4-4",
+      "question": "Jika A = {1, 2, 3} dan B = {2, 3, 4}, maka A ∪ B adalah...",
+      "options": ["{2, 3}", "{1, 2, 3, 4}", "{1, 2}", "{3, 4}"],
+      "correctIndex": 1
+    },
+    {
+      "id": "q-m7-4-5",
+      "question": "Jika A = {1, 2, 3} dan B = {2, 3, 4}, maka A ∩ B adalah...",
+      "options": ["{1, 2, 3, 4}", "{1, 4}", "{2, 3}", "{1, 3}"],
+      "correctIndex": 2
+    },
+    {
+      "id": "q-m7-4-6",
+      "question": "Notasi yang tepat untuk menyatakan himpunan bilangan asli adalah...",
+      "options": ["{0, 1, 2, 3, ...}", "{1, 2, 3, 4, ...}", "{-1, 0, 1, 2, ...}", "{2, 4, 6, 8, ...}"],
+      "correctIndex": 1
+    },
+    {
+      "id": "q-m7-4-7",
+      "question": "Himpunan kosong adalah himpunan yang...",
+      "options": ["mempunyai satu anggota", "tidak memiliki anggota", "memiliki banyak anggota", "memiliki dua anggota"],
+      "correctIndex": 1
+    },
+    {
+      "id": "q-m7-4-8",
+      "question": "Jika P = {a, b, c} dan Q = {b, c, d, e}, banyak anggota P ∪ Q adalah...",
+      "options": ["3", "4", "5", "6"],
+      "correctIndex": 2
+    },
+    {
+      "id": "q-m7-4-9",
+      "question": "Manakah yang merupakan himpunan bilangan genap antara 1 dan 10?",
+      "options": ["{2, 4, 6, 8}", "{2, 4, 6, 8, 10}", "{1, 2, 4, 6, 8}", "{2, 3, 4, 6, 8}"],
+      "correctIndex": 0
+    },
+    {
+      "id": "q-m7-4-10",
+      "question": "Jika A = {1, 2, 3, 4, 5} dan B = {4, 5, 6, 7}, maka A ∩ B adalah...",
+      "options": ["{1, 2, 3}", "{4, 5}", "{6, 7}", "{1, 2, 3, 6, 7}"],
+      "correctIndex": 1
+    }
+  ],
+  "m7_bab4_tryout": [
+    {
+      "id": "q-m7-4-tryout-1",
+      "question": "Himpunan huruf konsonan dalam kata 'MATEMATIKA' adalah...",
+      "options": ["{M, T, M, T, K}", "{M, T, K}", "{A, E, I}", "{M, A, T, E, I, K}"],
+      "correctIndex": 1
+    },
+    {
+      "id": "q-m7-4-tryout-2",
+      "question": "Perhatikan himpunan C = {bilangan ganjil antara 5 dan 15}. Banyak anggota C adalah...",
+      "options": ["4", "5", "6", "7"],
+      "correctIndex": 1
+    },
+    {
+      "id": "q-m7-4-tryout-3",
+      "question": "Jika M = {x | x < 5, x ∈ bilangan cacah}, maka M adalah...",
+      "options": ["{0, 1, 2, 3, 4}", "{1, 2, 3, 4}", "{0, 1, 2, 3, 4, 5}", "{2, 3, 4}"],
+      "correctIndex": 0
+    },
+    {
+      "id": "q-m7-4-tryout-4",
+      "question": "Dua himpunan disebut sama jika...",
+      "options": ["jumlah anggotanya sama", "memiliki anggota yang sama", "kedua-duanya himpunan kosong", "nama himpunannya sama"],
+      "correctIndex": 1
+    },
+    {
+      "id": "q-m7-4-tryout-5",
+      "question": "Jika A = {1, 2, 3} dan B = {1, 2, 3}, maka A = B adalah...",
+      "options": ["benar, karena nomornya sama", "salah, karena berbeda", "benar, karena memiliki anggota sama", "tidak bisa ditentukan"],
+      "correctIndex": 2
+    },
+    {
+      "id": "q-m7-4-tryout-6",
+      "question": "Jika S = {1, 2, 3, 4, 5, 6} dan A = {2, 3, 4}, maka komplemen A adalah...",
+      "options": ["{1, 5, 6}", "{1, 2, 3}", "{2, 3, 4}", "{4, 5, 6}"],
+      "correctIndex": 0
+    },
+    {
+      "id": "q-m7-4-tryout-7",
+      "question": "Jika P = {a, b, c, d} dan Q = {c, d, e}, maka P - Q adalah...",
+      "options": ["{a, b}", "{c, d}", "{e}", "{a, b, c}"],
+      "correctIndex": 0
+    },
+    {
+      "id": "q-m7-4-tryout-8",
+      "question": "Himpunan faktor dari 12 adalah...",
+      "options": ["{1, 2, 3, 4, 6, 12}", "{1, 2, 4, 12}", "{2, 3, 6, 12}", "{1, 2, 3, 6, 12}"],
+      "correctIndex": 0
+    },
+    {
+      "id": "q-m7-4-tryout-9",
+      "question": "Jika R = {x | 3 < x ≤ 7, x ∈ bilangan bulat}, maka R adalah...",
+      "options": ["{3, 4, 5, 6, 7}", "{4, 5, 6, 7}", "{4, 5, 6}", "{3, 4, 5, 6}"],
+      "correctIndex": 1
+    },
+    {
+      "id": "q-m7-4-tryout-10",
+      "question": "Jika A ⊆ B, maka A ∪ B = ...",
+      "options": ["A", "B", "∅", "A ∩ B"],
+      "correctIndex": 1
+    },
+    {
+      "id": "q-m7-4-tryout-11",
+      "question": "Banyak himpunan bagian dari {a, b, c} adalah...",
+      "options": ["3", "6", "8", "9"],
+      "correctIndex": 2
+    },
+    {
+      "id": "q-m7-4-tryout-12",
+      "question": "Jika X = {1, 2, 3, 4, 5} dan Y = {2, 4, 6, 8}, maka (X ∪ Y) - (X ∩ Y) adalah...",
+      "options": ["{1, 3, 5, 6, 8}", "{2, 4}", "{1, 2, 3, 4, 5, 6, 8}", "{6, 8}"],
+      "correctIndex": 0
+    },
+    {
+      "id": "q-m7-4-tryout-13",
+      "question": "Pernyataan berikut yang benar adalah...",
+      "options": ["3 ∈ {2, 3, 4}", "5 ∉ {1, 2, 3, 4, 5}", "{a} ⊆ {a, b, c}", "semua benar"],
+      "correctIndex": 3
+    },
+    {
+      "id": "q-m7-4-tryout-14",
+      "question": "Jika A ∩ B = ∅, maka A dan B disebut...",
+      "options": ["himpunan sama", "himpunan ekuivalen", "himpunan saling lepas", "himpunan bagian"],
+      "correctIndex": 2
+    },
+    {
+      "id": "q-m7-4-tryout-15",
+      "question": "Himpunan bilangan bulat negatif adalah...",
+      "options": ["{-1, -2, -3, ...}", "{..., -3, -2, -1, 0}", "{0, 1, 2, 3, ...}", "{-1, 0, 1, 2, ...}"],
+      "correctIndex": 0
+    }
+  ],
+  "m7_bab5_quizzes": [
+    {
+      "id": "q-m7-5-1",
+      "question": "Sudut yang besarnya 90° disebut...",
+      "options": ["sudut tumpul", "sudut siku-siku", "sudut lancip", "sudut refleks"],
+      "correctIndex": 1
+    },
+    {
+      "id": "q-m7-5-2",
+      "question": "Sudut yang besarnya kurang dari 90° disebut...",
+      "options": ["sudut siku-siku", "sudut tumpul", "sudut lancip", "sudut lurus"],
+      "correctIndex": 2
+    },
+    {
+      "id": "q-m7-5-3",
+      "question": "Sudut yang besarnya antara 90° dan 180° disebut...",
+      "options": ["sudut lancip", "sudut tumpul", "sudut siku-siku", "sudut refleks"],
+      "correctIndex": 1
+    },
+    {
+      "id": "q-m7-5-4",
+      "question": "Jika dua garis tidak berpotongan dan tidak sejajar, maka kedua garis tersebut disebut...",
+      "options": ["garis bersilang", "garis sejajar", "garis tegak lurus", "garis berhimpitan"],
+      "correctIndex": 0
+    },
+    {
+      "id": "q-m7-5-5",
+      "question": "Gabungan dua sudut yang bersebelahan dan membentuk garis lurus besarnya...",
+      "options": ["90°", "180°", "270°", "360°"],
+      "correctIndex": 1
+    },
+    {
+      "id": "q-m7-5-6",
+      "question": "Sudut yang besarnya 180° disebut...",
+      "options": ["sudut lancip", "sudut siku-siku", "sudut lurus", "sudut refleks"],
+      "correctIndex": 2
+    },
+    {
+      "id": "q-m7-5-7",
+      "question": "Dua garis yang saling tegak lurus membentuk sudut sebesar...",
+      "options": ["45°", "60°", "90°", "120°"],
+      "correctIndex": 2
+    },
+    {
+      "id": "q-m7-5-8",
+      "question": "Sudut refleks adalah sudut yang besarnya...",
+      "options": ["kurang dari 90°", "antara 90° dan 180°", "lebih dari 180° dan kurang dari 360°", "sama dengan 360°"],
+      "correctIndex": 2
+    },
+    {
+      "id": "q-m7-5-9",
+      "question": "Jika dua garis memiliki satu titik potong dan tegak lurus, maka keduanya disebut...",
+      "options": ["garis sejajar", "garis tegak lurus", "garis bersilang", "garis berhimpitan"],
+      "correctIndex": 1
+    },
+    {
+      "id": "q-m7-5-10",
+      "question": "Besar sudut AOB = 35°. Besar sudut BOC = 55°. Jika A, O, C segaris, besar sudut AOC adalah...",
+      "options": ["35°", "55°", "90°", "180°"],
+      "correctIndex": 3
+    }
+  ],
+  "m7_bab5_tryout": [
+    {
+      "id": "q-m7-5-tryout-1",
+      "question": "Jika sudut α dan β berpenyiku, dan α = 38°, maka β = ...",
+      "options": ["38°", "52°", "90°", "142°"],
+      "correctIndex": 1
+    },
+    {
+      "id": "q-m7-5-tryout-2",
+      "question": "Jika sudut x dan y berpelurus, dan x = 73°, maka y = ...",
+      "options": ["73°", "107°", "180°", "253°"],
+      "correctIndex": 1
+    },
+    {
+      "id": "q-m7-5-tryout-3",
+      "question": "Dua garis yang terletak dalam satu bidang dan tidak akan berpotongan di mana pun disebut...",
+      "options": ["garis bersilang", "garis tegak lurus", "garis sejajar", "garis berhimpitan"],
+      "correctIndex": 2
+    },
+    {
+      "id": "q-m7-5-tryout-4",
+      "question": "Perhatikan gambar berikut. Jika ∠AOB = 45°, maka ∠AOB adalah sudut...",
+      "options": ["lancip", "siku-siku", "tumpul", "lurus"],
+      "correctIndex": 0
+    },
+    {
+      "id": "q-m7-5-tryout-5",
+      "question": "Jika dua garis dipotong oleh sebuah garis transversal maka besar sudut-sudut yang terbentuk dapat dihitung. Sudut sehadap adalah sudut yang...",
+      "options": ["menghadap lurus", "memiliki besar sudut yang sama", "berada di sisi yang sama", "terletak di dalam dan luar garis"],
+      "correctIndex": 1
+    },
+    {
+      "id": "q-m7-5-tryout-6",
+      "question": "Sudut penyiku (komplemen) dari 28° adalah...",
+      "options": ["62°", "52°", "152°", "28°"],
+      "correctIndex": 0
+    },
+    {
+      "id": "q-m7-5-tryout-7",
+      "question": "Sudut pelurus (suplemen) dari 115° adalah...",
+      "options": ["65°", "75°", "115°", "245°"],
+      "correctIndex": 0
+    },
+    {
+      "id": "q-m7-5-tryout-8",
+      "question": "Jika ada tiga garis yang saling sejajar, maka hubungan di antara ketiga garis tersebut adalah...",
+      "options": ["tidak mungkin terjadi", "garis 1 sejajar garis 2, garis 2 sejajar garis 3, garis 1 sejajar garis 3", "semua garis akan berpotongan", "garis akan membentuk segitiga"],
+      "correctIndex": 1
+    },
+    {
+      "id": "q-m7-5-tryout-9",
+      "question": "Jika garis a sejajar garis b, dan garis b sejajar garis c, maka...",
+      "options": ["a tidak sejajar c", "a sejajar c", "a tegak lurus c", "tidak dapat ditentukan"],
+      "correctIndex": 1
+    },
+    {
+      "id": "q-m7-5-tryout-10",
+      "question": "Dua sudut yang bertolak belakang memiliki besar sudut yang...",
+      "options": ["berbeda", "sama", "jumlahnya 90°", "jumlahnya 180°"],
+      "correctIndex": 1
+    },
+    {
+      "id": "q-m7-5-tryout-11",
+      "question": "Jika ∠AOB dan ∠BOC adalah sudut berpenyiku, dan ∠AOB = 2x, ∠BOC = 3x, maka x = ...",
+      "options": ["18°", "30°", "36°", "45°"],
+      "correctIndex": 0
+    },
+    {
+      "id": "q-m7-5-tryout-12",
+      "question": "Jika garis l tegak lurus terhadap garis m, dan garis m sejajar dengan garis n, maka garis l terhadap garis n adalah...",
+      "options": ["sejajar", "tegak lurus", "bersilang", "berhimpitan"],
+      "correctIndex": 1
+    },
+    {
+      "id": "q-m7-5-tryout-13",
+      "question": "Banyak sudut yang terbentuk oleh 3 garis yang berbeda dengan tidak ada yang sejajar dan bertemu di satu titik adalah...",
+      "options": ["3", "6", "9", "12"],
+      "correctIndex": 2
+    },
+    {
+      "id": "q-m7-5-tryout-14",
+      "question": "Pada garis lurus, jika sudut pertama 45°, maka sudut keduanya adalah...",
+      "options": ["45°", "90°", "135°", "180°"],
+      "correctIndex": 2
+    },
+    {
+      "id": "q-m7-5-tryout-15",
+      "question": "Jika ∠PQR dan ∠RQS adalah sudut berpelurus, dan ∠PQR = (4x - 5)°, ∠RQS = (3x + 10)°, maka x = ...",
+      "options": ["15", "20", "25", "30"],
+      "correctIndex": 1
+    }
+  ]
+}
